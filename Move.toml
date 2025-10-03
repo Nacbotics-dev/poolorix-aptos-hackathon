@@ -1,0 +1,24 @@
+[package]
+name = "bonding_prediction_market"
+version = "1.0.0"
+authors = []
+edition = "2024.beta"
+compiler-version = "2"
+language-version = "2.2"
+
+[addresses]
+bonding_prediction_market = "0x17192da97f190899f3b9303fe84708364632529ab12f8a3aecf15c246b47dde6"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dependencies.AptosStdlib]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-stdlib"
+
+[dev-dependencies]
